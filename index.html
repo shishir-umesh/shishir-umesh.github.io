@@ -1,1 +1,69 @@
-Hi There!
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shishir Umesh</title>
+  <meta name="description" content="Shishir Umesh. One half reasons: education, work and technical projects. The other half wanders: photography, painting and film-making.">
+  <meta name="theme-color" content="#00102C">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,400..700,0..100,0..1&display=swap">
+  <link rel="preload" as="image" href="assets/brain-blueprint.png">
+  <link rel="preload" as="image" href="assets/brain-paint.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="stage" id="stage">
+
+    <!-- Right brain: the base layer, always fully painted. -->
+    <section class="half half--right" aria-label="Right brain: creative work">
+      <nav class="half__nav" aria-label="Creative work">
+        <a href="right/#photography">Photography</a>
+        <a href="right/#painting">Painting</a>
+        <a href="right/#film">Film-making</a>
+      </nav>
+      <div class="half__centre">
+        <img class="brain" src="assets/brain-paint.png" width="600" height="716" alt="A brain seen from above, painted in thick warm brushstrokes">
+        <p class="name name--right" aria-hidden="true"><span>Shishir</span> <span>Umesh</span></p>
+      </div>
+      <div class="half__foot">
+        <p class="tagline">The half that wanders.</p>
+        <a class="cta" href="right/">
+          <span class="cta__long">Enter the right brain</span><span class="cta__short">Right brain</span>
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Left brain: sits on top and is clipped at the seam. -->
+    <section class="half half--left" aria-label="Left brain: technical work">
+      <nav class="half__nav" aria-label="Technical work">
+        <a href="left/#education">Education</a>
+        <a href="left/#work">Work</a>
+        <a href="left/#projects">Projects</a>
+      </nav>
+      <div class="half__centre">
+        <img class="brain" src="assets/brain-blueprint.png" width="600" height="716" alt="The same brain drawn as a fine-line technical blueprint">
+        <h1 class="name name--left"><span>Shishir</span> <span>Umesh</span></h1>
+      </div>
+      <div class="half__foot">
+        <p class="tagline">The half that reasons.</p>
+        <a class="cta" href="left/">
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10H4M9 5l-5 5 5 5"/></svg>
+          <span class="cta__long">Enter the left brain</span><span class="cta__short">Left brain</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="balance">
+      <label class="balance__label" for="balance">Drag to shift the balance</label>
+      <input class="balance__range" id="balance" type="range" min="0" max="100" step="1" value="50" aria-valuetext="Evenly balanced">
+    </div>
+    <svg class="balance__grip" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6l-4 4 4 4M13 6l4 4-4 4"/></svg>
+
+  </main>
+  <script src="js/balance.js" defer></script>
+</body>
+</html>

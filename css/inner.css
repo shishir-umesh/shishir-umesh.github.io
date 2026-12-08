@@ -1,0 +1,18 @@
+/* Placeholder inner pages. They borrow the landing page's tokens and type. */
+@import url("styles.css");
+
+.inner { min-height: 100vh; min-height: 100svh; padding: clamp(24px, 6vw, 72px); display: flex; flex-direction: column; gap: 48px; }
+.inner--left { background: var(--navy); color: var(--navy-text); }
+.inner--right { background: var(--paper); color: var(--paper-text); }
+.inner a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; }
+.inner--left a:hover { color: var(--cyan); }
+.inner--right a:hover { color: var(--vermilion); }
+.inner h1 { margin: 0; font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.05; text-wrap: balance; }
+.inner--left h1 { font-weight: 650; font-stretch: 112%; letter-spacing: -0.025em; }
+.inner--right h1 { font-family: var(--serif); font-style: italic; font-weight: 500; font-variation-settings: "SOFT" 60, "WONK" 1; }
+.inner h2 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.2; }
+.inner--right h2 { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 1.75rem; }
+.inner section { max-width: 65ch; scroll-margin-top: 24px; }
+.inner p { margin: 0; }
+.inner--left p { color: var(--navy-muted); }
+.inner--right p { color: var(--paper-muted); }

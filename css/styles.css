@@ -19,9 +19,7 @@
   --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
 
-  --p: 0.5;                 /* seam position, 0 = far left, 1 = far right */
   --thumb: 44px;
-  --seam: calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--p));
 
   --pad: clamp(20px, 3.5vw, 48px);
   --pad-bottom: 124px;      /* room for the slider */
@@ -61,6 +59,11 @@ a:focus-visible {
 /* ---------- Stage and layers ---------- */
 
 .stage {
+  /* --p is the seam position: 0 = far left, 1 = far right. js/balance.js sets it here.
+     --seam must be declared on the same element as --p. A custom property is resolved
+     where it is declared, so a --seam on :root would freeze at the starting value. */
+  --p: 0.5;
+  --seam: calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--p));
   position: relative;
   height: 100vh;
   height: 100svh;

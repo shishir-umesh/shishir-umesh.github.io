@@ -309,13 +309,13 @@ a:focus-visible {
 @media (max-width: 600px) {
   :root {
     --pad: 20px;
-    --nav-h: 132px;
+    --nav-h: 176px;               /* four links on the left, 44px each */
     --foot-h: 124px;
-    --brain-h: clamp(170px, 25svh, 230px);
+    --brain-h: clamp(150px, 23svh, 220px);
     --name-size: clamp(2.75rem, 14.4vw, 3.75rem);
     --name-lines: 2;
   }
-  .stage { min-height: 700px; }
+  .stage { min-height: 780px; }
   .half__nav { flex-direction: column; flex-wrap: nowrap; }
   .half--right .half__nav { align-items: flex-end; justify-content: flex-start; }
   .name span { display: block; }

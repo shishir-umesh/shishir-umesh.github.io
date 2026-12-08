@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Left brain · Shishir Umesh</title>
+  <title>Left brain: education, work and projects · Shishir Umesh</title>
+  <meta name="description" content="Shishir Umesh is a Software Development Engineer II at Amazon Web Services, working on Route 53 DNS and API Gateway. Education, work and projects.">
   <meta name="theme-color" content="#00102C">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,21 +13,150 @@
   <link rel="stylesheet" href="../css/inner.css">
 </head>
 <body>
-  <main class="inner inner--left">
-    <a href="../">Back to both halves</a>
-    <h1>The half that reasons.</h1>
-    <section id="education">
-      <h2>Education</h2>
-      <p>Coming soon.</p>
-    </section>
-    <section id="work">
-      <h2>Work</h2>
-      <p>Coming soon.</p>
-    </section>
-    <section id="projects">
-      <h2>Projects</h2>
-      <p>Coming soon.</p>
-    </section>
-  </main>
+  <div class="page page--left">
+    <div class="page__inner">
+
+      <header class="topbar">
+        <a class="topbar__home" href="../">Shishir Umesh</a>
+        <nav class="topbar__nav" aria-label="On this page">
+          <a href="#education">Education</a>
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="../blog/">Blog</a>
+        </nav>
+        <a class="topbar__cross" href="../right/">
+          The right brain
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+        </a>
+      </header>
+
+      <main>
+        <div class="intro">
+          <div>
+            <h1>The half that reasons.</h1>
+            <p><strong>Software Development Engineer II at Amazon Web Services in Seattle.</strong> I design and develop production infrastructure for Route 53 DNS and API Gateway, and lead major engineering initiatives for distributed systems.</p>
+          </div>
+          <img src="../assets/brain-blueprint.png" width="600" height="716" alt="A brain seen from above, drawn as a fine-line technical blueprint">
+        </div>
+
+        <section class="band" id="education" aria-labelledby="education-h">
+          <h2 id="education-h">Education</h2>
+          <div class="band__body">
+            <ul class="rows">
+              <li>
+                <strong>Master of Science in Computer Science</strong>
+                <time datetime="2020">2020</time>
+                <span>Rutgers, The State University of New Jersey</span>
+              </li>
+              <li>
+                <strong>Bachelor of Engineering in Information Science and Engineering</strong>
+                <time datetime="2017">2017</time>
+                <span>New Horizon College of Engineering</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="band" id="work" aria-labelledby="work-h">
+          <h2 id="work-h">Work</h2>
+          <div class="band__body">
+            <p class="employer"><strong>Amazon Web Services (AWS)</strong>, Seattle, WA</p>
+
+            <article class="entry">
+              <h3>Software Development Engineer II, Route 53 DNS and API Gateway</h3>
+              <p class="entry__meta">July 2022 to present</p>
+              <p>Design and develop production infrastructure for AWS Route 53 DNS and API Gateway, leading major engineering initiatives for distributed systems. The five initiatives are described under <a href="#projects">Projects</a>.</p>
+            </article>
+
+            <article class="entry">
+              <h3>Software Development Engineer I, API Gateway</h3>
+              <p class="entry__meta">July 2020 to July 2022</p>
+              <ul>
+                <li>Developed customer-facing API capabilities and internal platform services, including multi-level base path mapping and a managed control-plane service that reduced implementation time from several weeks to days.</li>
+                <li>Built reusable AWS CDK infrastructure and a declarative testing framework for API Gateway TestHub, supporting integration testing for 39 production targets and moving regression detection into code review.</li>
+                <li>Trained and mentored interns and new team members and earned 90%+ positive feedback.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="band" id="projects" aria-labelledby="projects-h">
+          <h2 id="projects-h">Projects</h2>
+          <div class="band__body">
+
+            <article class="entry">
+              <h3>Autonomous Incident Triage</h3>
+              <p class="entry__meta">Route 53</p>
+              <ul>
+                <li>Lead technical direction and development of a multi-agent incident-triage system using LangGraph and Claude on Amazon Bedrock, coordinating 10 specialist agents and 112 tools with Bedrock Guardrails.</li>
+                <li>Reduced mean time to resolution from 45 to 12 minutes, saving 210 engineer hours per quarter, with 24.6% of eligible production tickets auto mitigated without human intervention.</li>
+                <li>Expanded the solution to 10 AWS Networking teams following security approval.</li>
+              </ul>
+            </article>
+
+            <article class="entry">
+              <h3>Pylons, Cellular Architecture</h3>
+              <p class="entry__meta">API Gateway</p>
+              <ul>
+                <li>Designed the cellular architecture for the API Gateway backend and coordinated dependencies with AWS Load Balancer and EC2 teams, reducing blast radius by 90% and infrastructure costs by 60%.</li>
+                <li>Eliminated architecture scaling limits and reduced instance registration and launch time from 55 to 15 minutes for API Gateway serving 300K requests/sec in its largest AWS region.</li>
+              </ul>
+            </article>
+
+            <article class="entry">
+              <h3>VPC DNS Query Logging</h3>
+              <p class="entry__meta">Route 53</p>
+              <ul>
+                <li>Develop the C/C++ data plane for Route 53 Resolver query logging, a packet-processing service handling 2M DNS responses/sec per AZ and 240B requests/day in the largest AWS regions.</li>
+                <li>Designed and implemented fail-open processing and contributed to multi-cluster sharding to overcome Redis’s 500-node cluster limit and maintain log delivery during failures.</li>
+              </ul>
+            </article>
+
+            <article class="entry">
+              <h3>Region Build Automation</h3>
+              <p class="entry__meta">API Gateway</p>
+              <ul>
+                <li>Led a team of 5 developers, providing technical direction and reviewing designs and code for API Gateway region-build automation.</li>
+                <li>Built Python tooling that eliminated manual intervention and saved 38 developer days per new region, supporting launches in 14+ AWS regions and 18+ availability zones.</li>
+              </ul>
+            </article>
+
+            <article class="entry">
+              <h3>Per-Customer Metrics and Anomaly Detection</h3>
+              <p class="entry__meta">API Gateway</p>
+              <ul>
+                <li>Built a high-cardinality metrics service to identify customer impact masked by high-traffic customers and improve service visibility.</li>
+                <li>Integrated anomaly detection into deployment pipelines that improved deployment safety by 70%+ and reduced detection time from 15 minutes to under 5 minutes.</li>
+              </ul>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="band" id="skills" aria-labelledby="skills-h">
+          <h2 id="skills-h">Skills</h2>
+          <div class="band__body">
+            <dl class="skills">
+              <dt>Languages</dt>
+              <dd>C++, Python, Java, JavaScript, TypeScript</dd>
+              <dt>Backend and infrastructure</dt>
+              <dd>Distributed Systems, System Design, Software Architecture, Microservices, REST APIs, Cloud Infrastructure, Amazon Web Services (AWS), Infrastructure as Code, AWS CDK, Redis, Linux</dd>
+              <dt>Networking and reliability</dt>
+              <dd>DNS, Observability, Production Monitoring</dd>
+              <dt>AI and ML</dt>
+              <dd>Amazon Bedrock, LangGraph, LangChain, Multi-Agent Systems, LLM Evaluation, RAG, Bedrock Guardrails</dd>
+            </dl>
+          </div>
+        </section>
+      </main>
+
+      <footer class="pagefoot">
+        <a href="../">Back to both halves</a>
+        <a href="https://github.com/shishir-umesh" rel="me">GitHub</a>
+      </footer>
+
+    </div>
+  </div>
 </body>
 </html>
